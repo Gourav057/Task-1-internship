@@ -1,0 +1,7 @@
+Employee_ID,Name,Age,Gender,Salary,Joining_Date,Department
+101,Rahul,25,M,30000,2022-01-12,IT
+102,Pooja,27,F,35000,2022-02-15,HR
+103,Amit,28,M,36333,2022-03-20,Finance
+104,Neha,27,F,40000,2022-04-10,IT
+106,Sunil,30,M,45000,2022-05-18,Sales
+107,Kiran,29,Unknown,38000,2022-06-25,HR
